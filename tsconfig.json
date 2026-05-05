@@ -1,0 +1,19 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "noImplicitAny": false,
+    "noUnusedParameters": true,   // ✅ show unused parameters warning
+    "noUnusedLocals": true,       // ✅ show unused variables warning
+    "skipLibCheck": true,
+    "allowJs": true,
+    "strictNullChecks": false
+  }
+}
