@@ -120,7 +120,23 @@ const Login = () => {
               Register
             </Link>
           </div>
+
+       
         </div>
+           {/* Test Credentials */}
+          <div className="mt-6 pt-6">
+            <p className="text-xs text-muted-foreground text-center font-semibold mb-3">Test Credentials</p>
+            <div className="bg-secondary rounded p-3 space-y-2">
+              <div className="flex justify-between items-center text-xs">
+                <span className="text-muted-foreground">Email:</span>
+                <code className="text-foreground font-mono">test@gmail.com</code>
+              </div>
+              <div className="flex justify-between items-center text-xs">
+                <span className="text-muted-foreground">Password:</span>
+                <code className="text-foreground font-mono">Password@123</code>
+              </div>
+            </div>
+          </div>
       </div>
     </div>
   );
